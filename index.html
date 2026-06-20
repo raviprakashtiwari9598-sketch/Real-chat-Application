@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Real-Time Chat Application</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+        <div class="app-title">
+            <h2>Real-Time Chat</h2>
+        </div>
+
+        <!-- Search -->
+
+        <div class="search-box">
+            <input
+            type="text"
+            id="searchInput"
+            placeholder="Search contacts">
+        </div>
+
+        <!-- Users -->
+
+        <div class="contact-list" id="contactList">
+
+            <div class="contact active" data-user="Prince">
+
+                <div class="avatar">
+                    P
+                </div>
+
+                <div class="contact-info">
+                    <h4>Prince</h4>
+                    <p>Online</p>
+                </div>
+
+            </div>
+
+            <div class="contact" data-user="Suraj">
+
+                <div class="avatar">
+                    S
+                </div>
+
+                <div class="contact-info">
+                    <h4>Suraj</h4>
+                    <p>Last seen recently</p>
+                </div>
+
+            </div>
+
+            <div class="contact" data-user="Prateek">
+
+                <div class="avatar">
+                    Pr
+                </div>
+
+                <div class="contact-info">
+                    <h4>Prateek</h4>
+                    <p>Online</p>
+                </div>
+
+            </div>
+
+            <div class="contact" data-user="Badal">
+
+                <div class="avatar">
+                    B
+                </div>
+
+                <div class="contact-info">
+                    <h4>Badal</h4>
+                    <p>Last seen 10 min ago</p>
+                </div>
+
+            </div>
+
+            <div class="contact" data-user="Shubham">
+
+                <div class="avatar">
+                    Sh
+                </div>
+
+                <div class="contact-info">
+                    <h4>Shubham</h4>
+                    <p>Online</p>
+                </div>
+
+            </div>
+
+            <div class="contact" data-user="BCA Group">
+
+                <div class="avatar group">
+                    G
+                </div>
+
+                <div class="contact-info">
+                    <h4>BCA Group</h4>
+                    <p>25 members</p>
+                </div>
+
+            </div>
+
+            <div class="contact" data-user="Project Team">
+
+                <div class="avatar group">
+                    T
+                </div>
+
+                <div class="contact-info">
+                    <h4>Project Team</h4>
+                    <p>5 members</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Chat Area -->
+
+    <div class="chat-section">
+
+        <!-- Header -->
+
+        <div class="chat-header">
+
+            <div>
+
+                <h3 id="chatName">
+                    Prince
+                </h3>
+
+                <span id="chatStatus">
+                    Online
+                </span>
+
+            </div>
+
+            <div class="header-icons">
+
+                📞
+                🎥
+                📌
+
+            </div>
+
+        </div>
+
+        <!-- Messages -->
+
+        <div class="chat-box" id="chatBox">
+
+            <div class="message received">
+
+                Hello Ravi 👋
+
+                <span class="time">
+                    10:00 AM
+                </span>
+
+            </div>
+
+        </div>
+
+        <!-- Typing -->
+
+        <div id="typingIndicator">
+
+        </div>
+
+        <!-- Input -->
+
+        <div class="chat-input">
+
+            <input
+            type="text"
+            id="messageInput"
+            placeholder="Write a message...">
+
+            <button id="sendBtn">
+                Send
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
